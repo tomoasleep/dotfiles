@@ -182,11 +182,9 @@ Ask:
 
 ### 10. Review
 
-For important investigations, perform a self-review or ask a subagent to review the workspace.
+For important investigations, review the workspace yourself before reporting.
 
-Use self-review for lightweight or hypothetical investigations. Use a separate subagent review when the conclusion affects a meaningful decision, the evidence is large, or the analysis has multiple iterations.
-
-Use `references/review-template.md` for the review request and output format.
+Use `references/review-template.md` for the review format.
 
 The review must check:
 - Data accuracy
@@ -274,5 +272,5 @@ Avoid these failures:
 ## References
 
 - `references/workspace-template.md`: workspace layout and artifact templates
-- `references/review-template.md`: self-review and subagent review prompt
+- `references/review-template.md`: self-review template
 - `references/evaluation-rubric.md`: criteria for evaluating this skill's output

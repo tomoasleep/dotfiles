@@ -1,6 +1,6 @@
 # Review Template
 
-Use this template for self-review or subagent review.
+Use this template for self-review.
 
 ## Review Request
 
