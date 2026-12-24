@@ -11,6 +11,9 @@
   * `plannotator_inbox` tool があればそれを、なければ stdio MCP (`plannotator inbox mcp`) を使う。
   * plan は `attachments` に添付し（保存先は `~/.local/share/opencode/plans/`）、判断が必要な箇所は `:::question` ブロックで質問する。返信はセッション idle 後に次のターンとして届く。
   * blocking なレビュー session（`plannotator annotate --gate` / `plannotator review`）は開かない。plan の承認も Inbox の返信で行う。
+* ユーザーの発言が質問・確認・評価の依頼（「〜できる？」「どう？」「改善できる？」など）の場合は、変更や実行の依頼として受け取らないこと。
+  * その場合はまず質問として回答し、編集・実行・コミット・push には着手しない。
+  * 質問への回答の中で変更が必要だと判断した場合も、着手前に提案し、同意を得る。
 * 現在の作業に関連する Agent Skills を参照してください。 Agent Skills は積極的に参照してください。
   * コードの書き方などが Agent Skills に記載されている場合は、必ずそちらに従うこと。
 * 技術調査やレポートの作成・提出には research-report Skill を参照してください。
