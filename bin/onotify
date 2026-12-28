@@ -37,6 +37,9 @@ case "$(uname -s)" in
     fi
     ;;
   Linux)
+    if command -v omalauncher >/dev/null; then
+      exec omalauncher notify "${TITLE:-Notification}" "${SUBTITLE:+$SUBTITLE: }$MESSAGE"
+    fi
     if grep -qi microsoft /proc/version 2>/dev/null; then
       powershell=$(command -v powershell.exe || echo /mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe)
       if [ ! -x "$powershell" ]; then

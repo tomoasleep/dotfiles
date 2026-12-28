@@ -22,7 +22,10 @@ end
 
 class ::Specinfra::Command::Termux < ::Specinfra::Command::Debian; end
 
-if node['platform']
+if ENV['DOTFILES_OMALAUNCHER'] == '1'
+  raise 'omalauncher required' unless run_command('command -v omalauncher').success?
+  include_role 'omalauncher'
+elsif node['platform']
   include_role node['platform']
 elsif (termux_info = run_command('termux-info')) && termux_info.success?
   class ::Specinfra::Backend::Base
